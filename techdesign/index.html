@@ -250,10 +250,164 @@
     <button class="tab" id="tab-saved">Saved <span id="saved-count"></span></button>
     <div class="counter" id="counter"></div>
   </div>
-  <div class="chips" id="chips"><button class="chip active" data-category="All">All</button><button class="chip" data-category="LLM Inference &amp; AI Labs">LLM Inference &amp; AI Labs</button><button class="chip" data-category="Systems Design &amp; Distributed Systems">Systems Design &amp; Distributed Systems</button><button class="chip" data-category="FAANG Engineering">FAANG Engineering</button><button class="chip" data-category="Tier 1 Engineering Blogs">Tier 1 Engineering Blogs</button><button class="chip" data-category="AI Startups Engineering">AI Startups Engineering</button></div>
+  <div class="chips" id="chips"><button class="chip active" data-category="All">All</button><button class="chip" data-category="FAANG Engineering">FAANG Engineering</button><button class="chip" data-category="Tier 1 Engineering Blogs">Tier 1 Engineering Blogs</button><button class="chip" data-category="LLM Inference &amp; AI Labs">LLM Inference &amp; AI Labs</button><button class="chip" data-category="Systems Design &amp; Distributed Systems">Systems Design &amp; Distributed Systems</button><button class="chip" data-category="AI Startups Engineering">AI Startups Engineering</button></div>
 </header>
 
 <main id="feed">
+
+<article class="card" data-url="https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/" data-category="FAANG Engineering">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(348,45%,32%),hsl(38,50%,18%))"><img src="https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/08/21/ARCHBLOG-1585-1.jpeg" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">AA</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">AWS Architecture Blog</span>
+        <span>FAANG Engineering</span>
+        <span>·</span>
+        <span data-published="2026-12-07T16:11:10+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service</h2>
+      <p class="summary">Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-service access.</p>
+      <div class="actions">
+        <a class="read-link" href="https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-url="https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/" data-category="FAANG Engineering">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(348,45%,32%),hsl(38,50%,18%))"><img src="https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/01/ARCHBLOG-1752-1.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">AA</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">AWS Architecture Blog</span>
+        <span>FAANG Engineering</span>
+        <span>·</span>
+        <span data-published="2026-12-07T15:58:41+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>How Meltwater boosted Elasticsearch performance with AWS Graviton4</h2>
+      <p class="summary">Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.</p>
+      <div class="actions">
+        <a class="read-link" href="https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-url="https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/" data-category="FAANG Engineering">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(348,45%,32%),hsl(38,50%,18%))"><img src="https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/01/ARCHBLOG-1633-1.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">AA</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">AWS Architecture Blog</span>
+        <span>FAANG Engineering</span>
+        <span>·</span>
+        <span data-published="2026-12-07T15:55:42+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI</h2>
+      <p class="summary">Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.</p>
+      <div class="actions">
+        <a class="read-link" href="https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-url="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/" data-category="FAANG Engineering">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(348,45%,32%),hsl(38,50%,18%))"><img src="https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/23/ARCHBLOG-1675-1.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">AA</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">AWS Architecture Blog</span>
+        <span>FAANG Engineering</span>
+        <span>·</span>
+        <span data-published="2026-12-07T14:43:57+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>Retire your Kafka consumer loop with Amazon MSK and AWS Lambda</h2>
+      <p class="summary">Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.</p>
+      <div class="actions">
+        <a class="read-link" href="https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-url="https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data" data-category="Tier 1 Engineering Blogs">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(206,45%,32%),hsl(256,50%,18%))"><img src="https://www.databricks.com/sites/default/files/blog_images/ltap-in-action-lakebase-postgres-now-supports-blog-img-og.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">DB</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">Databricks Blog</span>
+        <span>Tier 1 Engineering Blogs</span>
+        <span>·</span>
+        <span data-published="2026-12-07T14:26:29+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data</h2>
+      <p class="summary">Organizations want to run real-time analytics on live transactional data without sacrificing consistency...</p>
+      <div class="actions">
+        <a class="read-link" href="https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-url="https://machinelearning.apple.com/research/rubrics-privileged-information" data-category="FAANG Engineering">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(246,45%,32%),hsl(296,50%,18%))"><img src="https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">AM</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">Apple Machine Learning Research</span>
+        <span>FAANG Engineering</span>
+        <span>·</span>
+        <span data-published="2026-12-07T00:00:00+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>Rubrics as Privileged Information for Open-Ended Generation</h2>
+      <p class="summary">On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit many valid responses. Rubrics have served as scalar…</p>
+      <div class="actions">
+        <a class="read-link" href="https://machinelearning.apple.com/research/rubrics-privileged-information" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
+
+<article class="card" data-url="https://huggingface.co/blog/harness-adapters-for-all" data-category="LLM Inference &amp; AI Labs">
+  <div class="card-inner">
+    <div class="hero" style="background:linear-gradient(135deg,hsl(242,45%,32%),hsl(292,50%,18%))"><img src="https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HF</div></div>
+    <div class="body">
+      <div class="meta">
+        <span class="source">Hugging Face Blog</span>
+        <span>LLM Inference &amp; AI Labs</span>
+        <span>·</span>
+        <span data-published="2026-12-07T00:00:00+00:00"></span>
+        <span class="seen"></span>
+      </div>
+      <h2>Harness Adapters for All, Now!</h2>
+      <p class="summary">The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness. Harness adapters are small sets of weights that you add to a language model to help it use a particular harness. They can…</p>
+      <div class="actions">
+        <a class="read-link" href="https://huggingface.co/blog/harness-adapters-for-all" target="_blank" rel="noopener">Read full post →</a>
+        <button class="save-btn" title="Save for later">☆</button>
+      </div>
+      <div class="swipe-hint">swipe up for next</div>
+    </div>
+  </div>
+</article>
 
 <article class="card" data-url="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" data-category="LLM Inference &amp; AI Labs">
   <div class="card-inner">
@@ -2388,560 +2542,10 @@
     </div>
   </div>
 </article>
-
-<article class="card" data-url="https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security" data-category="Tier 1 Engineering Blogs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(206,45%,32%),hsl(256,50%,18%))"><img src="https://www.databricks.com/sites/default/files/blog_images/databricks-ventures-invests-in-empirical-security-to-blog-img-og.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">DB</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Databricks Blog</span>
-        <span>Tier 1 Engineering Blogs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T16:30:00+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse</h2>
-      <p class="summary">We are excited to welcome Empirical Security to the Databricks Ventures portfolio...</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://skegdb.com/" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><img src="https://skegdb.com/brand/share.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-30T16:26:06+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Show HN: Skeg – A memory-efficient vector database and KV store written in Rust</h2>
-      <p class="summary">Skeg combines vector search and key-value storage. Disk-backed indexes keep full vectors on disk, leaving memory for your model. Run the supported key-value commands alongside Skeg’s vector commands over RESP3. A disk index uses quantized codes to find candidates and reads the original vectors to rerank them. Full float32 vectors stay on disk. Skeg reads the shortlisted vectors for reranking. Switch between the console and terminal to see how…</p>
-      <div class="actions">
-        <a class="read-link" href="https://skegdb.com/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://news.ycombinator.com/item?id=50701847" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><div class="placeholder">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T16:22:52+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Show HN: Fronset – The cheapest LLM that&#x27;s good enough for a pipeline step</h2>
-      <p class="summary">Fronset is just me. It began as a deep research application on an LLM pipeline; I wanted to get a feel for how LLM driven applications will look in the future. My first scenario was Nova ( https://nova.kapualabs.com ), a content and financial-analysis publication. I always wanted to have an application that does stock related research before I decide to buy some. From day one I built it to pick a model for each step because I doubted frontier…</p>
-      <div class="actions">
-        <a class="read-link" href="https://news.ycombinator.com/item?id=50701847" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://huggingface.co/blog/allenai/olmicro" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(242,45%,32%),hsl(292,50%,18%))"><img src="https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HF</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hugging Face Blog</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T16:17:39+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Introducing Olmicro: Small, efficient hybrid models built in the open</h2>
-      <p class="summary">Today we’re releasing Olmicro , a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern language models with modest compute resources. Model suites, or families of models trained with a consistent recipe across several sizes, give researchers a controlled way to study how language models…</p>
-      <div class="actions">
-        <a class="read-link" href="https://huggingface.co/blog/allenai/olmicro" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><img src="https://image.cnbcfm.com/api/v1/image/108555372-1796055625019-108555372-1795102552807-gettyimages-2305321046-ANTHROPIC_IPO.jpg?v=1796055638&amp;w=1920&amp;h=1080" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T16:05:18+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Anthropic delays next AI model pretraining until January</h2>
-      <p class="summary">Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.pinecone.io/blog/postgres-to-foundationdb/" data-category="AI Startups Engineering">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(270,45%,32%),hsl(320,50%,18%))"><img src="https://www.pinecone.io/api/og/?title=Our%20data%20plane%20doesn&#x27;t%20run%20on%20Postgres%20anymore" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">PE</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Pinecone Engineering</span>
-        <span>AI Startups Engineering</span>
-        <span>·</span>
-        <span data-published="2026-11-30T16:00:00+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Our data plane doesn&#x27;t run on Postgres anymore</h2>
-      <p class="summary">Pinecone&#x27;s serverless data plane went from 77 managed Postgres databases to zero. How we migrated metadata live to FoundationDB and object storage.</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.pinecone.io/blog/postgres-to-foundationdb/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://p95.qainsights.com/" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><img src="https://p95.qainsights.com/og-image.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:38:18+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>P95 Bench – LLM Benchmark for Performance Test Scripts</h2>
-      <p class="summary">High reasoning Core · 26 scenarios × 4 tools = 104 tasks · 11 models · updated 26 Nov 2026 Tool plus model, measured on 26 JMeter tasks. Separate from model scores, rankings, value frontier and heatmap. Turns count native agent turns for Feather Wand and recorded API responses for direct. Repairs retain the historical Core trigger; offline grading creates no new repairs. Feather Wand latest + Terra: List-price estimate from native per-turn usage…</p>
-      <div class="actions">
-        <a class="read-link" href="https://p95.qainsights.com/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.alphaxiv.org/abs/2611.35246" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><img src="https://api.alphaxiv.org/open-graph/v1/paper/2611.35246.png?v=2" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:30:58+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Do Language Models Still Need the Compiler?</h2>
-      <p class="summary">Context: Software must sometimes be changed without its source code, which is lost, cannot be rebuilt or belongs to a third party. Maintenance then means patching the executable, and a language model could make that edit itself. Objectives: To measure how often language models change the behaviour of a small executable by editing its bits, with and without source code and a disassembler listing, and where failed runs fail. Methods: Six models…</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.alphaxiv.org/abs/2611.35246" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://toots.github.io/shine/" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><div class="placeholder">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:21:34+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Show HN: Shine fixed-point MP3 encoder feat. LLM-extracted psychoacoustic model</h2>
-      <p class="summary">Shine is a fixed-point MP3 encoder for devices without a floating-point unit. Version 4.0 adds a psychoacoustic model, still in fixed point, with no libm. It was built with an AI coding assistant in three separate passes. First, a description of how an existing psychoacoustic model behaves. Then, from that description alone, a normative spec (doc/psy in the repo). Finally, an implementation written from the spec alone. After that, PEAQ-driven…</p>
-      <div class="actions">
-        <a class="read-link" href="https://toots.github.io/shine/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://github.com/dualverse-ai/pocketrl" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><img src="https://repository-images.githubusercontent.com/1474681810/3517ddde-57b5-4a65-a063-1f0b0311fd9a" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:18:07+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71</h2>
-      <p class="summary">We&#x27;re releasing PocketRL, a low-cost, memory-efficient repo for training LLMs with RL. A 7B model trains on a single RTX 5090 in less than 8 hours, at a cost of $4.71, with no drop in performance. Similar models cost at least 10x more to train. It scales up to a 27B model, which fits on four 5090s and trains for only $23.53. PocketRL uses two ideas to bring memory use from 113 GiB down to 18 GiB: 1. Run the optimizer in a small basis fitted to…</p>
-      <div class="actions">
-        <a class="read-link" href="https://github.com/dualverse-ai/pocketrl" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://opper.ai/aleph-alpha/kolibri-1-1" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><img src="https://opper.ai/api/og/aleph-alpha/kolibri-1-1/share" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:15:21+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Aleph Alpha&#x27;s latest model free for a week</h2>
-      <p class="summary">by Aleph Alpha · Released 23 Nov 2026 , 51 days after Kolibri 1 · Announcement · All Aleph Alpha releases Free Kolibri 1.1 is Aleph Alpha&#x27;s successor to Kolibri 1, a mixture-of-experts reasoning model released on 23 November 2026 under the Apache 2.0 license. It has 75 billion parameters in total and activates about 3.44 billion per token. Training continued from a Kolibri 1 checkpoint and added sparse attention, in which most layers focus on…</p>
-      <div class="actions">
-        <a class="read-link" href="https://opper.ai/aleph-alpha/kolibri-1-1" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(242,45%,32%),hsl(292,50%,18%))"><img src="https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HF</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hugging Face Blog</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:10:01+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</h2>
-      <p class="summary">Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the Docling team at IBM is releasing Granite Docling V2 : two compact, open models that turn any page into a complete, structured document in a single step, with every element in its place. Granite Docling V2 is the next step after SmolDocling and Granite Docling 258M…</p>
-      <div class="actions">
-        <a class="read-link" href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(253,45%,32%),hsl(303,50%,18%))"><div class="placeholder">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — LLM &amp; AI Inference</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:00:35+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>FT: Anthropic delays next model launch to improve safety and security</h2>
-      <p class="summary">No summary available.</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" data-category="FAANG Engineering">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(235,45%,32%),hsl(285,50%,18%))"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">GA</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Google AI Blog</span>
-        <span>FAANG Engineering</span>
-        <span>·</span>
-        <span data-published="2026-11-30T15:00:00+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>We&#x27;re rolling out a new model training control for Search Services History.</h2>
-      <p class="summary">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.</p>
-      <div class="actions">
-        <a class="read-link" href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://huggingface.co/blog/nvidia/autofa" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(242,45%,32%),hsl(292,50%,18%))"><img src="https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HF</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hugging Face Blog</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T13:56:10+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>AutoFA: Towards Targeted AI Improvement</h2>
-      <p class="summary">An evaluation score tells us how often a model fails, but not how or why . A failed task looks the same in aggregate metrics whether the model misinterpreted an image, exploited a shortcut in the evaluation, or was penalized by an incorrect reference answer. Yet, each failure calls for a different intervention: better training data, a revised reward signal, a change to the evaluation harness, or a correction to the benchmark itself. Failure…</p>
-      <div class="actions">
-        <a class="read-link" href="https://huggingface.co/blog/nvidia/autofa" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.phoronix.com/news/Linux-7.5-Slab-Tiny" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><img src="https://www.phoronix.net/image.php?id=2026&amp;image=linux_slab_tiny" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-30T13:43:39+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Linux 7.5 to Introduce &quot;Slab_tiny&quot; Boot Option for Systems with Limited RAM</h2>
-      <p class="summary">Michael Larabel is the principal author of Phoronix.com and founded the site in 2004 with a focus on enriching the Linux hardware experience. Michael has written more than 20,000 articles covering the state of Linux hardware support, Linux performance, graphics drivers, and other topics. Michael is also the lead developer of the Phoronix Test Suite, Phoromatic, and OpenBenchmarking.org automated benchmarking software. He can be followed via…</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.phoronix.com/news/Linux-7.5-Slab-Tiny" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact" data-category="Tier 1 Engineering Blogs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(206,45%,32%),hsl(256,50%,18%))"><img src="https://www.databricks.com/sites/default/files/blog_images/retention-context-trust-turning-observability-data-into-blog-img-og.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">DB</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Databricks Blog</span>
-        <span>Tier 1 Engineering Blogs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T13:30:00+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Retention, context, trust: turning observability data into business impact</h2>
-      <p class="summary">It&#x27;s 2:00 AM and your checkout service is giving errors. Your observability tool...</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" data-category="LLM Inference &amp; AI Labs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(242,45%,32%),hsl(292,50%,18%))"><img src="https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HF</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hugging Face Blog</span>
-        <span>LLM Inference &amp; AI Labs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T11:16:32+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Edge AI in wonderland</h2>
-      <p class="summary">If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is simple: Edge AI means carrying intelligence with me wherever I go. Imagine sitting at an airport, on a plane, on a train, or traveling somewhere where connectivity is unreliable, slow, or simply non-existent. Your device doesn’t suddenly become useless. It still carries intelligence with it, ready to help…</p>
-      <div class="actions">
-        <a class="read-link" href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights" data-category="Tier 1 Engineering Blogs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(206,45%,32%),hsl(256,50%,18%))"><img src="https://www.databricks.com/sites/default/files/2026-11/2026-11-Blog-Diagnosing-serverless-job-performance-A-practitioner-s-guide-to-query-performance-insights-OG-1200x628-2x.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">DB</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Databricks Blog</span>
-        <span>Tier 1 Engineering Blogs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T07:22:16+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Diagnosing serverless job performance: A practitioner&#x27;s guide to query performance insights</h2>
-      <p class="summary">When a job slows down, you have many places to start investigating and no obvious...</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.vldb.org/pvldb/vol19/p4965-giceva.pdf" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><div class="placeholder">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-30T06:12:40+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Future-Proof Data Systems [pdf]</h2>
-      <p class="summary">No summary available.</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.vldb.org/pvldb/vol19/p4965-giceva.pdf" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://tuladb.com/docs/quick-eval/" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><img src="https://tuladb.com/og/docs-quick-eval.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-30T03:29:14+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Show HN: TulaDB – a ledger database with holds, limits and idempotent retries</h2>
-      <p class="summary">Run a three-node TulaDB cluster with the dashboard, the REST API, Prometheus and Grafana on your machine with Docker or Podman, from the release&#x27;s container images, then walk the API with the Postman collection. The fastest way to see every TulaDB component working together on a developer machine. The eval download starts a three-node cluster with the operator dashboard, the REST API (the Python SDK server), Prometheus and Grafana, from…</p>
-      <div class="actions">
-        <a class="read-link" href="https://tuladb.com/docs/quick-eval/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/" data-category="Tier 1 Engineering Blogs">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(182,45%,32%),hsl(232,50%,18%))"><img src="https://www.canva.dev/_next/static/media/thumbnail.a3bab45c.png" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">CE</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Canva Engineering</span>
-        <span>Tier 1 Engineering Blogs</span>
-        <span>·</span>
-        <span data-published="2026-11-30T03:00:00+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Training and Serving Multimodal LLMs in Production</h2>
-      <p class="summary">Canva’s 4B vision-language model performs 30+ content and quality checks on 100k+ images a day. Here’s how we trained and served it to return probabilities for each check, cut LLM costs by 85%, and reduced p50 production latency from 3.5 s to 240 ms.</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://github.com/libredb/libredb-studio" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><img src="https://opengraph.githubassets.com/0eefb2b0414b06ad366d626ef21e98d3259775d9bb85e71ab19a04d2a7b3bc22/libredb/libredb-studio" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-29T20:01:20+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Open-source database IDE in the browser, with an agent that runs on local models</h2>
-      <p class="summary">One browser tab for PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, SQLite, Couchbase, ClickHouse, Druid, DuckDB, Turso and more. An open-source SQL IDE with SSO, audit trail and AI-assisted...</p>
-      <div class="actions">
-        <a class="read-link" href="https://github.com/libredb/libredb-studio" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://ghoti.miocevic.com/" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><img src="https://ghoti.miocevic.com/assets/img/og.jpg" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-29T18:47:43+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Show HN: Ghoti, a small coordination service for distributed systems</h2>
-      <p class="summary">I built Ghoti because sometimes using a small centralized server with in-memory state and no persistence was easier than coordinating with each other.</p>
-      <div class="actions">
-        <a class="read-link" href="https://ghoti.miocevic.com/" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
-
-<article class="card" data-url="https://www.expressvpn.com/research/2billion-credentials-exposed" data-category="Systems Design &amp; Distributed Systems">
-  <div class="card-inner">
-    <div class="hero" style="background:linear-gradient(135deg,hsl(78,45%,32%),hsl(128,50%,18%))"><img src="https://www.expressvpn.com/wp-ws-cache/uploads-expressvpn/2026/11/nearly_2_billion_credentials_exposed_in_a_publicly_accessible_database.jpg" alt="" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="placeholder" style="display:none">HN</div></div>
-    <div class="body">
-      <div class="meta">
-        <span class="source">Hacker News — Systems &amp; Distributed</span>
-        <span>Systems Design &amp; Distributed Systems</span>
-        <span>·</span>
-        <span data-published="2026-11-29T17:26:09+00:00"></span>
-        <span class="seen"></span>
-      </div>
-      <h2>Nearly 2B credentials exposed in a publicly accessible database</h2>
-      <p class="summary">One subscription gives you access to a fast-growing suite of privacy and security tools that work seamlessly together to improve your digital life. ExpressVPN for Teams Get fast, secure VPN protection for growing teams. Easy to deploy, simple to manage, built to scale. ExpressVPN Industry-leading, ultra-fast VPN with secure servers in 113 countries. ExpressMailGuard Private email relay service to protect your inbox and identity. ExpressAI The…</p>
-      <div class="actions">
-        <a class="read-link" href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener">Read full post →</a>
-        <button class="save-btn" title="Save for later">☆</button>
-      </div>
-      <div class="swipe-hint">swipe up for next</div>
-    </div>
-  </div>
-</article>
 <div class="empty" id="empty"><b>Nothing here</b><span>Tap ☆ on any card to keep it, or pick another category.</span></div>
 <div class="card"><div class="card-inner"><div class="body" style="justify-content:center;text-align:center">
   <h2>That's all for now 🎉</h2>
-  <p class="summary" style="text-align:center">Updated Dec 06, 2026 14:11 UTC · refreshes daily</p>
+  <p class="summary" style="text-align:center">Updated Dec 07, 2026 16:40 UTC · refreshes daily</p>
 </div></div></div>
 </main>
 
